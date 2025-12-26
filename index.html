@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Conversor de moedas</title>
+  </head>
+
+  <body>
+    
+      <div class="director">CodeClube Converso Money</div>
+      <div class="center">
+      <label
+        >Converter de <br>
+        <select>
+          <option value="Real">R$ Real Brasileiro</option>
+        </select>
+      </label>
+      
+      <label>
+        Converter para <br>
+        <select class="selecionar">
+          <option value="Dolar">US$ Dólar Americano</option>
+          <option value="Euro">€Euro</option>
+          
+
+        </select>
+      </label>
+      <label>
+        valor <br>
+        <input class="valor-digitado" placeholder="10.000" />
+      </label>
+      <button class="botao-converter">Converter</button>
+      <nav>
+        <img src="./img/brasil.png" alt="">
+        <p class="nome-real">Real</p>
+        <p class=" valor-real">R$0.00</p>
+
+        <img src="./img/Vector.png" alt="">
+        
+        <img src="./img/estados-unidos.png" alt="">
+        <p class="nome-dolar">Dolar</p>
+        <p class="valor-dolar">US$ 0.00</p>
+        
+        <img src="./img/euro.png" alt="">
+        <p class="nome-euro">Euro</p>
+        <p class="valor-euro">€$ 0.00</p>
+        
+        
+      </nav>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body {
+   background-color:#D8DDE3 ;
+}
+.center{
+    
+    display: flex;
+    flex-direction: column;
+    height: 800px;
+    background-color: aliceblue;
+    width:450px;
+    align-items: center;
+    margin: auto auto;
+    
+}
+
+   
+.director {
+    background-color:#4C9BE4;
+    width: 450px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    display: flex;   
+    font-size: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: auto auto;
+    margin-top: 50px;
+}
+label{
+    font-weight: 700;
+    margin-top: 10px;
+}
+select, input {
+    width: 400px;
+    height: 30px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+button {
+    width: 300px;
+    height: 50px;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: #4C9BE4;
+    cursor: pointer;
+    border: none;
+    font-size: 20px;
+}
+button:hover {
+    opacity: 0.8;
+}
+nav {
+    border: 2px solid #5DE2E7 ;
+    width: 300px;
+    height: 450px;
+    margin-top: 20px;
+}
+img {
+    margin-top: 10px;
+    display: flex;
+    margin: auto auto;
+    margin-top: 20px;
+}
+p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
